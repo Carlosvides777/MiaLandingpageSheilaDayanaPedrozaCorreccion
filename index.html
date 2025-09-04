@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Story+Script&display=swap');
+</style>
+    <title>Mi CV - Landing Page</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="./shei.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <h1 class="profile-name">Sheila Dayana 11°3</h1>
+            <p class="profile-summary">
+               Soy estudiante en formación en Psicología, con gran interés en comprender el comportamiento humano y contribuir al bienestar emocional de las personas. Me defino como una persona empática, responsable y comprometida con el aprendizaje constante, con la meta de desarrollar herramientas que favorezcan el crecimiento personal, la salud mental y las relaciones humanas.
+            </p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mailto:elias.vance.dev@email.com">Sheiladayanapedroza@gmail.com</a></p>
+                <p><strong>Teléfono:</strong><a href="http://wa.me/+57" target="_blank" rel="noopener noreferrer">+57 3153827136</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Psicología |  Universidad De Los Andes</h4>
+                    <p>Psicología | Año de Finalización: 2028</p>
+                    <P>Descripción: La carrera de Psicología forma profesionales capaces de comprender, evaluar y promover el bienestar mental y emocional de las personas, aplicando técnicas científicas en distintos contextos como la salud, la educación y el trabajo.</P>
+                </li>
+                <li>
+                    <h4>Licenciatura En Derecho | Universidad De Los Andes</h4>
+                    <p>Licenciatura En Derecho| Año de Finalización: 2027</p>
+                    <p>Descripción:  La carrera de Derecho forma profesionales con sólidos conocimientos jurídicos, capacitados para interpretar, aplicar y defender las leyes en diversos ámbitos, promoviendo la justicia y el orden social.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Derechos Humanos | ONG</h4>
+                    <p>Enero 2028 - Diciembre 2028 <br>Descripción: Apoyé en la defensa de derechos de poblaciones vulnerables, participando en asesoría legal, campañas de sensibilización y elaboración de informes.</p>
+                </li>
+                <li>
+                    <h4>Recursos Humanos | Ecopetrol </h4>
+                    <p>Julio 2029 - Agosto 2029 <br>Descripción: Apoyé en procesos de selección de personal, evaluación psicológica, bienestar laboral y desarrollo organizacional dentro del entorno corporativo de Ecopetrol.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>Aplicación e interpretación de pruebas psicométricas y proyectivas</li>
+                    <li>Entrevistas clínicas y laborales</li>
+                    <li>Diseño y ejecución de programas de intervención psicológica</li>
+                    <li>Elaboración de informes psicológicos</li>
+                    <li>Manejo de técnicas de evaluación y diagnóstico psicológico</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Empatía</li>
+                    <li>Escucha activa</li>
+                    <li>Comunicación asertiva</li>
+                    <li>Pensamiento crítico</li>
+                    <li>Trabajo en equipo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="./shei.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <a href="https://www.tiktok.com" target="_blank" class="linktree-link"><strong>tiktok</strong></a>
+            <a href="https" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
+            <a href="URL_PORTAFOLIO" target="_blank" class="linktree-link"><strong>Portafolio</strong></a>
+            </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Dayanita <br> Todos los derechos reservados.</p>
+        <p>Desde mis suaños para el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
